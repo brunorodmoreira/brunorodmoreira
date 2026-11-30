@@ -1,5 +1,17 @@
-Software engineer, OSS contributor and crafter of [Ollie Shop](https://ollie.shop).
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Rio de Janeiro at night, with a cable car climbing to Sugarloaf" />
+</p>
 
-![TypeScript, Rust, Go, Python, React, Next.js, Tailwind CSS, Node.js, Bun, PostgreSQL, Elasticsearch, AWS, Google Cloud, Docker, Linux, Grafana](https://skillicons.dev/icons?i=ts,rust,go,python,react,nextjs,tailwind,nodejs,bun,postgres,elasticsearch,aws,gcp,docker,linux,grafana&perline=8)
+<h3 align="center">Oi, I'm Bruno.</h3>
 
-bruno@brunormoreira.com
+<p align="center">
+  Software engineer, OSS contributor and crafter of <a href="https://ollie.shop">Ollie Shop</a>.
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,rust,go,python,react,nextjs,tailwind,nodejs,bun,postgres,elasticsearch,aws,gcp,docker,linux,grafana&perline=8" alt="TypeScript, Rust, Go, Python, React, Next.js, Tailwind CSS, Node.js, Bun, PostgreSQL, Elasticsearch, AWS, Google Cloud, Docker, Linux, Grafana" />
+</p>
+
+<p align="center">
+  <a href="https://bruno.rio">bruno.rio</a>
+</p>
