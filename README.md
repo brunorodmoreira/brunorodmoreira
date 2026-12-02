@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Rio de Janeiro at night, with a cable car climbing to Sugarloaf" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.svg" />
+    <img src="assets/banner-day.svg" width="100%" alt="Rio de Janeiro, with a cable car climbing to Sugarloaf" />
+  </picture>
 </p>
 
 <h3 align="center">Oi, I'm Bruno.</h3>

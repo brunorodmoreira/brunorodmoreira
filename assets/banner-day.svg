@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t">
+  <title id="t">Rio de Janeiro on a sunny day, with a cable car climbing to Sugarloaf</title>
+  <style>
+    .car { transform: translate(861px, 118px); animation: ride 16s ease-in-out infinite alternate; }
+    @keyframes ride {
+      0%, 6%    { transform: translate(755px, 160px); }
+      28%       { transform: translate(808px, 142px); }
+      50%       { transform: translate(861px, 118px); }
+      72%       { transform: translate(913px, 90px); }
+      94%, 100% { transform: translate(964px, 57px); }
+    }
+    @media (prefers-reduced-motion: reduce) { .car { animation: none; } }
+  </style>
+  <clipPath id="c"><rect width="1200" height="320" rx="14"/></clipPath>
+  <g clip-path="url(#c)">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa6ff"/><stop offset="1" stop-color="#d6ebff"/></linearGradient></defs>
+    <rect width="1200" height="320" fill="url(#sky)"/>
+
+    <circle cx="520" cy="80" r="46" fill="#fff4c2" opacity=".7"/>
+    <circle cx="520" cy="80" r="28" fill="#ffcf4d"/>
+    <g fill="#ffffff" opacity=".9">
+      <path d="M90 92a20 20 0 0 1 36-12a16 16 0 0 1 28 8a12 12 0 0 1 2 24H98a14 14 0 0 1-8-20Z"/>
+      <path d="M330 52a14 14 0 0 1 26-8a11 11 0 0 1 20 6a9 9 0 0 1 2 17h-42a10 10 0 0 1-6-15Z"/>
+      <path d="M690 72a18 18 0 0 1 32-10a14 14 0 0 1 25 7a11 11 0 0 1 2 21h-52a12 12 0 0 1-7-18Z"/>
+      <path d="M1080 104a16 16 0 0 1 29-9a12 12 0 0 1 22 6a10 10 0 0 1 2 19h-47a11 11 0 0 1-6-16Z"/>
+    </g>
+
+    <path fill="#2b3f9e" d="M0 250V214C50 196 90 214 120 204C150 190 168 145 188 118C196 106 212 106 220 118C242 150 262 192 305 208C345 223 370 205 420 218C470 232 520 228 590 250Z"/>
+    <g stroke="#e8e8ff" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M204 108V87M193 94H215"/>
+    </g>
+    <circle cx="204" cy="83" r="3" fill="#e8e8ff"/>
+
+    <path fill="#2b3f9e" d="M1010 250C1060 214 1105 222 1135 206C1165 192 1185 204 1200 200V250Z"/>
+    <path fill="#2f2fe4" d="M815 250C850 232 870 196 888 142C908 80 933 54 974 55C1018 57 1036 98 1049 150C1062 204 1082 236 1122 250Z"/>
+    <path fill="#162e93" d="M628 250C660 226 676 168 748 161C815 156 842 212 892 250Z"/>
+
+    <g stroke="#1a1953" stroke-width="1.6" fill="none">
+      <path d="M636 243Q702 212 755 160"/>
+      <path d="M755 160Q862 128 964 57"/>
+    </g>
+    <g class="car">
+      <path d="M0 0V8" stroke="#1a1953" stroke-width="2"/>
+      <rect x="-13" y="8" width="26" height="17" rx="5" fill="#ffcf4d"/>
+      <path d="M-8 13h4v5h-4zM-2 13h4v5h-4zM4 13h4v5h-4z" fill="#080616"/>
+    </g>
+
+    <rect y="250" width="1200" height="70" fill="#1f5fd0"/>
+    <g stroke="#8fc2ff" stroke-width="3" stroke-linecap="round">
+      <path d="M60 272h70M180 298h44M330 284h60M560 268h40M660 292h90M900 268h120M940 284h60M1080 300h54"/>
+    </g>
+    <g fill="#ffffff">
+      <path d="M440 276V254L456 276ZM436 280h26l-4 5h-18Z"/>
+      <path d="M492 292V276L504 292ZM489 295h20l-3 4h-14Z"/>
+    </g>
+  </g>
+</svg>
