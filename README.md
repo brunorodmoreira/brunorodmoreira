@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.svg" />
-    <img src="assets/banner-day.svg" width="100%" alt="Rio de Janeiro, with a cable car climbing to Sugarloaf" />
+    <img src="assets/banner-day.svg" width="100%" alt="Rio de Janeiro through a day and a night, with a cable car climbing to Sugarloaf and boats on the bay" />
   </picture>
 </p>
 
