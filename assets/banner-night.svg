@@ -26,6 +26,8 @@
 .sun{transform:rotate(171.707deg);animation:sun 60s linear -37.5s infinite}
 @keyframes moon{0%{transform:rotate(180deg)}40%{transform:rotate(270deg)}85%{transform:rotate(450deg)}100%{transform:rotate(540deg)}}
 .moon{transform:rotate(360deg);animation:moon 60s linear -37.5s infinite}
+@keyframes moonface{0%{transform:rotate(-180deg)}40%{transform:rotate(-270deg)}85%{transform:rotate(-450deg)}100%{transform:rotate(-540deg)}}
+.moonface{transform:rotate(-360deg);animation:moonface 60s linear -37.5s infinite}
 @keyframes drift{from{transform:translateX(-10px)}to{transform:translateX(10px)}}
 .d0{animation:drift 17s ease-in-out 0s infinite alternate}
 .d1{animation:drift 23s ease-in-out -7.66667s infinite alternate}
@@ -60,7 +62,7 @@
       <circle r="46" fill="#fff4c2" fill-opacity=".7"/><circle r="28" fill="#ffcf4d"/>
     </g></g></g>
     <g transform="translate(600 330)"><g class="moon"><g transform="translate(0 -260)">
-      <circle r="26" fill="#d9d9fb" mask="url(#crescent)"/>
+      <g class="moonface"><circle r="26" fill="#d9d9fb" mask="url(#crescent)"/></g>
     </g></g></g>
 
     <path fill="#2b3f9e" d="M0 250V214C50 196 90 214 120 204C150 190 168 145 188 118C196 106 212 106 220 118C242 150 262 192 305 208C345 223 370 205 420 218C470 232 520 228 590 250Z"/><path class="night" fill="#1a1953" d="M0 250V214C50 196 90 214 120 204C150 190 168 145 188 118C196 106 212 106 220 118C242 150 262 192 305 208C345 223 370 205 420 218C470 232 520 228 590 250Z"/>
